@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="md_theme_light_primary">#3F51B5</color>
+    <color name="md_theme_light_onPrimary">#FFFFFF</color>
+    <color name="md_theme_light_background">#F9FAFD</color>
+    <color name="md_theme_light_surface">#FFFFFF</color>
+    <color name="md_theme_light_onSurface">#1A1C1E</color>
+
+    <color name="md_theme_dark_primary">#BBC3FF</color>
+    <color name="md_theme_dark_onPrimary">#11237C</color>
+    <color name="md_theme_dark_background">#111318</color>
+    <color name="md_theme_dark_surface">#191C20</color>
+    <color name="md_theme_dark_onSurface">#E3E2E6</color>
+
+    <color name="chip_bg">#E8EAFD</color>
+</resources>

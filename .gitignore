@@ -1,0 +1,35 @@
+# --- IntelliJ / Android Studio ---
+*.iml
+.idea/
+
+# --- Gradle ---
+.gradle/
+**/build/
+
+# --- Local config ---
+local.properties
+
+# --- Native build artifacts ---
+.externalNativeBuild/
+.cxx/
+
+# --- APK / AAB outputs ---
+*.apk
+*.aab
+
+# --- Logs / temp ---
+*.log
+*.tmp
+
+# --- OS files ---
+.DS_Store
+Thumbs.db
+
+# --- Secrets / signing (do not commit) ---
+*.jks
+*.keystore
+keystore.properties
+
+# --- Misc Android outputs ---
+captures/
+

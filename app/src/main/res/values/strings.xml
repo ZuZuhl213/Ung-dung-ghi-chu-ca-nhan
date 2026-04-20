@@ -1,0 +1,55 @@
+<resources>
+    <string name="app_name">Quan ly ghi chu ca nhan</string>
+    <string name="menu_home">Ghi chu</string>
+    <string name="menu_labels">Nhan</string>
+    <string name="menu_reports">Bao cao</string>
+
+    <string name="title_add_note">Them ghi chu</string>
+    <string name="title_edit_note">Sua ghi chu</string>
+    <string name="title_note_detail">Chi tiet ghi chu</string>
+    <string name="title_add_label">Them nhan</string>
+    <string name="title_edit_label">Sua nhan</string>
+
+    <string name="hint_search">Tim ghi chu...</string>
+    <string name="hint_note_title">Tieu de</string>
+    <string name="hint_note_content">Noi dung</string>
+    <string name="hint_label_name">Ten nhan</string>
+    <string name="label">Nhan</string>
+
+    <string name="action_add_note">Them ghi chu</string>
+    <string name="action_add_label">Them nhan</string>
+    <string name="action_save">Luu</string>
+    <string name="action_cancel">Huy</string>
+    <string name="action_delete">Xoa</string>
+    <string name="action_edit">Sua</string>
+    <string name="action_sort">Sap xep</string>
+
+    <string name="filter_all_labels">Tat ca nhan</string>
+
+    <string name="empty_notes">Chua co ghi chu nao. Nhan nut + de tao ghi chu dau tien.</string>
+    <string name="empty_labels">Chua co nhan nao.</string>
+    <string name="empty_report_by_label">Khong co ghi chu cho nhan nay.</string>
+    <string name="empty_report_meeting">Khong tim thay ghi chu co tu khoa hop trong tuan nay.</string>
+
+    <string name="report_by_label">Liet ke ghi chu theo nhan</string>
+    <string name="report_meeting_week">Ghi chu co tu khoa hop trong tuan nay</string>
+
+    <string name="error_title_required">Tieu de khong duoc de trong</string>
+    <string name="error_content_required">Noi dung khong duoc de trong</string>
+    <string name="error_select_label">Vui long chon nhan</string>
+    <string name="error_label_required">Ten nhan khong duoc de trong</string>
+    <string name="error_label_duplicated">Ten nhan da ton tai</string>
+    <string name="error_label_in_use">Khong the xoa nhan dang duoc gan cho ghi chu</string>
+
+    <string name="message_note_added">Da them ghi chu</string>
+    <string name="message_note_updated">Da cap nhat ghi chu</string>
+    <string name="message_note_deleted">Da xoa ghi chu</string>
+    <string name="message_note_not_found">Khong tim thay ghi chu</string>
+    <string name="message_label_added">Da them nhan</string>
+    <string name="message_label_updated">Da cap nhat nhan</string>
+    <string name="message_label_deleted">Da xoa nhan</string>
+
+    <string name="dialog_delete_title">Xac nhan xoa</string>
+    <string name="dialog_delete_note_message">Ban co chac muon xoa ghi chu nay?</string>
+    <string name="dialog_delete_label_message">Ban co chac muon xoa nhan nay?</string>
+</resources>
